@@ -1,0 +1,7 @@
+*.log
+*.swp
+*~
+.DS_Store
+/tmp/
+tincan_send.*
+tincan_recv.*
